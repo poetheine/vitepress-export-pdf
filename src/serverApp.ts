@@ -59,6 +59,8 @@ export async function serverApp(dir = 'docs', commandOptions: CommandOptions = {
     urlOrigin = commandOptions.urlOrigin,
     pdfOutlines = commandOptions.pdfOutlines,
     outlineContainerSelector = '.VPContent',
+    usePagedJs,
+    pagedJsTimeout,
   } = userConfig
 
   const devServer = await createDevApp(sourceDir, { port: PORT, host: HOST })
@@ -93,6 +95,8 @@ export async function serverApp(dir = 'docs', commandOptions: CommandOptions = {
       routePatterns,
       puppeteerLaunchOptions,
       outlineContainerSelector,
+      usePagedJs,
+      pagedJsTimeout,
     })
   }
   catch (error) {

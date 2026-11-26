@@ -16,4 +16,6 @@ export interface UserConfig {
   pdfOutlines?: boolean
   urlOrigin?: string
   outlineContainerSelector?: string
+  usePagedJs?: boolean
+  pagedJsTimeout?: number
 }
